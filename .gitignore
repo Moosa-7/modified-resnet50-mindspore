@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.ckpt
+flower_photos.tgz
+kaggle/
+flower_dataset/
